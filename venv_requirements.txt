@@ -4,10 +4,10 @@
 # Standard requirements
 black==26.10.1
 build==1.6.1
-coverage==7.17.5
+coverage==7.18.0
 coveralls==4.1.0
 flake8==7.5.0
-pylint==4.1.4
+pylint==4.1.5
 pytest==9.2.0
 setuptools==84.2.1
 twine==7.0.0
